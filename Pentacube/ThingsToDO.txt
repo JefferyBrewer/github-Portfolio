@@ -1,0 +1,31 @@
+Things still to do:
+Game 2 "Farkle" Game
+come up with a unique name 
+https://en.wikipedia.org/wiki/Farkle
+
+
+Game 3 "Close the box" Game
+come up with a unique name
+https://en.wikipedia.org/wiki/Shut_the_box
+
+Game 4 "???" Game
+come up with a unique name
+
+OVERALL GAME IDEAS:
+// - Add support for more languages
+// - Add sound effects and background music
+// - look at creating harder AI's
+// - Add multiplayer support
+// - Improve UI/UX design match title screen more- Done?
+// - Add a scoreboard to track wins/losses
+// - Optimize performance for lower-end devices
+// - Add more themes and color schemes
+// - Implement a save/load game feature
+// - Add more game modes (e.g., timed mode, challenge mode)
+// - Improve accessibility features (e.g., colorblind mode)
+// - Add a chat feature for multiplayer games
+// - Implement achievements and rewards system
+// - Improve AI to learn from player strategies
+// - Add support for mobile devices
+// - Implement cloud saving for cross-device play
+

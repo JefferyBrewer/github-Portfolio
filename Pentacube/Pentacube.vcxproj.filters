@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{3db2057d-6376-48d6-b05b-9fbd2aa6aa61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game">
+      <UniqueIdentifier>{7aa4cd93-0395-4a15-8e3c-f3ecc7567786}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="PentaCube Game\Pentacube">
+      <UniqueIdentifier>{127cd756-6278-4f15-a12f-e25b224bbb32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Pentacube\Header Files">
+      <UniqueIdentifier>{c1331f84-1d1f-442c-81bb-7269975c465d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Pentacube\Source Files">
+      <UniqueIdentifier>{4c89fbac-5e05-405d-aa39-468530ad7498}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Shared">
+      <UniqueIdentifier>{6c028a04-61f0-4710-94ed-d9e51073b84e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Shared\Header Files">
+      <UniqueIdentifier>{a052e735-c346-4af9-8cda-ca7804ae68b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Shared\Source files">
+      <UniqueIdentifier>{b16e0616-af51-4fdb-a1f1-6b8800ce5fba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Launcher">
+      <UniqueIdentifier>{181936ed-959a-458d-bffe-c21eca21beef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Launcher\Header Files">
+      <UniqueIdentifier>{5b58ee37-e72d-4c1e-88b6-c300537dabc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="PentaCube Game\Launcher\Source Files">
+      <UniqueIdentifier>{f0074ce8-5dd5-4468-a5cc-d8558a50b460}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3">
+      <UniqueIdentifier>{2782f7a4-d030-44af-9dfb-8c760a093891}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Launcher">
+      <UniqueIdentifier>{c7a2f45e-b4cb-4910-8380-1c5857aaeedb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Launcher\Header Files">
+      <UniqueIdentifier>{40feb8d8-cf06-4067-a7f8-5c9982ae91bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Launcher\Source Files">
+      <UniqueIdentifier>{b609eed5-d85c-40b1-8026-1f52272c944f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Game">
+      <UniqueIdentifier>{4cc42f74-56bf-40f9-b091-a85d5f9ae750}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Game\Header Files">
+      <UniqueIdentifier>{92b3c97a-c37e-4fe1-bc7c-b001180288a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Game\Source Files">
+      <UniqueIdentifier>{b0c46800-b478-4bbe-8527-4328f3f66a68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Shared">
+      <UniqueIdentifier>{858c51a6-d947-4db5-b82a-951e0d392fa5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Resource Files">
+      <UniqueIdentifier>{3bd0402a-29af-40ee-a464-a638d69010fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Resource Files\Header Files">
+      <UniqueIdentifier>{d52154a2-deb7-4d3d-ba15-24d3435eb3e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 3\Resource Files\Source Files">
+      <UniqueIdentifier>{8bd7bb78-78fa-4a95-ab0d-55c57148518a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4">
+      <UniqueIdentifier>{d595ad5e-4d29-411b-b10d-d26c3cfe8a78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Game">
+      <UniqueIdentifier>{dd286d9b-c833-4b89-8605-c29367d2cead}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Game\Header Files">
+      <UniqueIdentifier>{ad0590e0-641a-4496-b714-76558513b3f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Game\Source Files">
+      <UniqueIdentifier>{0e05261f-87db-42af-bd9b-1ea0700c16fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Launcher">
+      <UniqueIdentifier>{99092b06-e2b3-422b-9850-6793cc600903}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Launcher\Header Files">
+      <UniqueIdentifier>{e6317f6d-b9d9-439d-9819-a0c5316fdc6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Launcher\Source Files">
+      <UniqueIdentifier>{2c946fdc-c166-473b-aa86-51d95a463722}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Resource Files">
+      <UniqueIdentifier>{e433547f-a500-427f-bce5-822eeb8d84fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Resource Files\Header Files">
+      <UniqueIdentifier>{0215682d-9e37-48a8-a63f-330b445916fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Resource Files\Source Files">
+      <UniqueIdentifier>{70d749ec-6c1f-4a5e-91fd-4dbae1caa451}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game 4\Shared">
+      <UniqueIdentifier>{99e61950-e95f-405b-a32c-b20ad99abb71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="TallyRush Game">
+      <UniqueIdentifier>{0fe12c3a-52b3-4937-a8f8-515f08ad1b29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\Launcher">
+      <UniqueIdentifier>{0f316028-5a6f-4974-a3d6-9a084b0dbab6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\Launcher\Header Files">
+      <UniqueIdentifier>{be544604-c7c8-4f8e-912e-aa1f3d4628f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\Launcher\Source Files">
+      <UniqueIdentifier>{0fc26b03-d5cb-4820-9c06-0bfd9dc5c38f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\Resource Files">
+      <UniqueIdentifier>{0d837e05-625c-4922-bdac-a950b2554b02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\Resource Files\Header Files">
+      <UniqueIdentifier>{1ec91c03-2187-4ec3-9112-930232f9a288}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\Resource Files\Source Files">
+      <UniqueIdentifier>{392ded91-d83d-41bb-9062-5ff88fb6943e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\Shared">
+      <UniqueIdentifier>{349c73f9-9c10-4aec-ba88-7afb907bbaf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\TallyRush">
+      <UniqueIdentifier>{ae453323-f797-4315-91a0-caa6017fcec1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\TallyRush\Header Files">
+      <UniqueIdentifier>{ec9ef68a-2011-4f4b-a0eb-a019a7425ac1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TallyRush Game\TallyRush\Source Files">
+      <UniqueIdentifier>{a3306d68-295f-4460-9e09-fd67664a0b72}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PentacubeGameLauncher.h">
+      <Filter>PentaCube Game\Launcher\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PentacubeUI.h">
+      <Filter>PentaCube Game\Pentacube\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PentacubeGameCore.h">
+      <Filter>PentaCube Game\Pentacube\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PentacubeAI.h">
+      <Filter>PentaCube Game\Pentacube\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PentacubeGraphics.h">
+      <Filter>PentaCube Game\Pentacube\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PentacubeHighScoreManager.h">
+      <Filter>PentaCube Game\Pentacube\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>PentaCube Game\Shared\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>PentaCube Game\Shared\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>PentaCube Game\Shared\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Pentacube.h">
+      <Filter>PentaCube Game\Shared\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TallyRushGame.h">
+      <Filter>TallyRush Game\TallyRush\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TallyRushUI.h">
+      <Filter>TallyRush Game\TallyRush\Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TallyRushAI.h">
+      <Filter>TallyRush Game\TallyRush\Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="PentacubeGameLauncher.cpp">
+      <Filter>PentaCube Game\Launcher\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PentacubeUI_Launcher.cpp">
+      <Filter>PentaCube Game\Launcher\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>PentaCube Game\Shared\Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="PentacubeUI_Paint.cpp">
+      <Filter>PentaCube Game\Pentacube\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PentacubeUI_Game.cpp">
+      <Filter>PentaCube Game\Pentacube\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PentacubeUI_Core.cpp">
+      <Filter>PentaCube Game\Pentacube\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PentacubeUI_Controls.cpp">
+      <Filter>PentaCube Game\Pentacube\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PentacubeUI_Commands.cpp">
+      <Filter>PentaCube Game\Pentacube\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TallyRushUI.cpp">
+      <Filter>TallyRush Game\TallyRush\Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TallyRushUI_Paint.cpp">
+      <Filter>TallyRush Game\TallyRush\Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Pentacube.rc">
+      <Filter>PentaCube Game\Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>PentaCube Game\Resource Files</Filter>
+    </Image>
+    <Image Include="Pentacube.ico">
+      <Filter>PentaCube Game\Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitignore" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ThingsToDO.txt">
+      <Filter>PentaCube Game\Resource Files</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
